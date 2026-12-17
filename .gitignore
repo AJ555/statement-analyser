@@ -1,0 +1,21 @@
+# Build output
+dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Never commit real financial data or reports
+finance-ledger/
+statement-report/
+*.ledger.json
+ledger-export.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*

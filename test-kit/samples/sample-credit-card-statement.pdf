@@ -1,0 +1,218 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (StatementAnalyser test kit)
+/Author (anonymous)
+/Creator (unspecified)
+/Title (Sample statement)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 3581
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 36 783.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 87.1188 0 Td 22 TL /F2 18 Tf 0 0 0 rg (EXAMPLE CARD   Credit Card Statement) Tj T* -87.1188 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 765.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 10 Tf 12 TL (SAMPLE DOCUMENT FOR TESTING ONLY. All names, numbers and amounts are made up.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 757.8898 cm
+Q
+q
+1 0 0 1 36 745.8898 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F1 10 Tf 0 0 0 rg (Card No: XXXX XXXX XXXX 9999  ) Tj (  Statement date: 23/11/2026  ) Tj (  Payment due: 13/12/2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 733.8898 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F1 10 Tf 0 0 0 rg (Total amount due: Rs. 18,236.05  ) Tj (  Minimum due: Rs. 911.80) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 723.8898 cm
+Q
+q
+1 0 0 1 47.6378 435.8898 cm
+q
+.827451 .827451 .827451 rg
+n 0 288 500 -18 re f*
+0 0 0 rg
+BT /F1 8.5 Tf 12 TL ET
+BT 1 0 0 1 6 276.5 Tm (Date) Tj T* ET
+BT 1 0 0 1 66 276.5 Tm (Transaction details) Tj T* ET
+BT 1 0 0 1 443.935 276.5 Tm (Amount \(Rs.\)) Tj T* ET
+BT 1 0 0 1 6 258.5 Tm (24/10/26) Tj T* ET
+BT 1 0 0 1 66 258.5 Tm (NETFLIX.COM MUMBAI) Tj T* ET
+BT 1 0 0 1 468.007 258.5 Tm (649.00) Tj T* ET
+BT 1 0 0 1 6 240.5 Tm (26/10/26) Tj T* ET
+BT 1 0 0 1 66 240.5 Tm (AMAZON PAY INDIA) Tj T* ET
+BT 1 0 0 1 460.918 240.5 Tm (3,499.00) Tj T* ET
+BT 1 0 0 1 6 222.5 Tm (27/10/26) Tj T* ET
+BT 1 0 0 1 66 222.5 Tm (UBER INDIA SYSTEMS) Tj T* ET
+BT 1 0 0 1 468.007 222.5 Tm (412.00) Tj T* ET
+BT 1 0 0 1 6 204.5 Tm (29/10/26) Tj T* ET
+BT 1 0 0 1 66 204.5 Tm (SWIGGY MUMBAI) Tj T* ET
+BT 1 0 0 1 468.007 204.5 Tm (820.00) Tj T* ET
+BT 1 0 0 1 6 186.5 Tm (02/11/26) Tj T* ET
+BT 1 0 0 1 66 186.5 Tm (PAYMENT RECEIVED - THANK YOU) Tj T* ET
+BT 1 0 0 1 444.8615 186.5 Tm (18,450.00 Cr) Tj T* ET
+BT 1 0 0 1 6 168.5 Tm (04/11/26) Tj T* ET
+BT 1 0 0 1 66 168.5 Tm (INDIGO AIRLINES) Tj T* ET
+BT 1 0 0 1 460.918 168.5 Tm (7,860.00) Tj T* ET
+BT 1 0 0 1 6 150.5 Tm (06/11/26) Tj T* ET
+BT 1 0 0 1 66 150.5 Tm (ZOMATO LTD) Tj T* ET
+BT 1 0 0 1 468.007 150.5 Tm (560.00) Tj T* ET
+BT 1 0 0 1 6 132.5 Tm (09/11/26) Tj T* ET
+BT 1 0 0 1 66 132.5 Tm (APPLE.COM/BILL) Tj T* ET
+BT 1 0 0 1 468.007 132.5 Tm (199.00) Tj T* ET
+BT 1 0 0 1 6 114.5 Tm (12/11/26) Tj T* ET
+BT 1 0 0 1 66 114.5 Tm (DECATHLON SPORTS) Tj T* ET
+BT 1 0 0 1 460.918 114.5 Tm (2,799.00) Tj T* ET
+BT 1 0 0 1 6 96.5 Tm (15/11/26) Tj T* ET
+BT 1 0 0 1 66 96.5 Tm (AMAZON REFUND) Tj T* ET
+BT 1 0 0 1 456.6765 96.5 Tm (899.00 Cr) Tj T* ET
+BT 1 0 0 1 6 78.5 Tm (18/11/26) Tj T* ET
+BT 1 0 0 1 66 78.5 Tm (FOREIGN CURRENCY MARKUP FEE) Tj T* ET
+BT 1 0 0 1 468.007 78.5 Tm (112.50) Tj T* ET
+BT 1 0 0 1 6 60.5 Tm (18/11/26) Tj T* ET
+BT 1 0 0 1 66 60.5 Tm (IGST ON MARKUP FEE) Tj T* ET
+BT 1 0 0 1 472.733 60.5 Tm (20.25) Tj T* ET
+BT 1 0 0 1 6 42.5 Tm (20/11/26) Tj T* ET
+BT 1 0 0 1 66 42.5 Tm (SPOTIFY INDIA) Tj T* ET
+BT 1 0 0 1 468.007 42.5 Tm (119.00) Tj T* ET
+BT 1 0 0 1 6 24.5 Tm (22/11/26) Tj T* ET
+BT 1 0 0 1 66 24.5 Tm (LATE PAYMENT FEE) Tj T* ET
+BT 1 0 0 1 468.007 24.5 Tm (700.00) Tj T* ET
+BT 1 0 0 1 6 6.5 Tm (22/11/26) Tj T* ET
+BT 1 0 0 1 66 6.5 Tm (FINANCE CHARGES) Tj T* ET
+BT 1 0 0 1 468.007 6.5 Tm (486.30) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.25 w
+n 0 288 m 500 288 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 288 l S
+n 500 0 m 500 288 l S
+n 0 270 m 500 270 l S
+n 0 252 m 500 252 l S
+n 0 234 m 500 234 l S
+n 0 216 m 500 216 l S
+n 0 198 m 500 198 l S
+n 0 180 m 500 180 l S
+n 0 162 m 500 162 l S
+n 0 144 m 500 144 l S
+n 0 126 m 500 126 l S
+n 0 108 m 500 108 l S
+n 0 90 m 500 90 l S
+n 0 72 m 500 72 l S
+n 0 54 m 500 54 l S
+n 0 36 m 500 36 l S
+n 0 18 m 500 18 l S
+n 60 0 m 60 288 l S
+n 390 0 m 390 288 l S
+Q
+Q
+Q
+ 
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000144 00000 n 
+0000000203 00000 n 
+0000000252 00000 n 
+0000000451 00000 n 
+0000004084 00000 n 
+0000004135 00000 n 
+0000004242 00000 n 
+0000004354 00000 n 
+trailer
+<<
+/Size 10
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+4469
+%%EOF

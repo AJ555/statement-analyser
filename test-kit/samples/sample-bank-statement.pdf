@@ -1,0 +1,421 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (StatementAnalyser test kit)
+/Author (anonymous)
+/Creator (unspecified)
+/Title (Sample statement)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 2
+/Kids [ 4 0 R 10 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 10568
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 36 783.8898 cm
+q
+BT 1 0 0 1 0 4 Tm 69.1278 0 Td 22 TL /F2 18 Tf 0 0 0 rg (EXAMPLE BANK LTD   Statement of Account) Tj T* -69.1278 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 765.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 10 Tf 12 TL (SAMPLE DOCUMENT FOR TESTING ONLY. All names, numbers and amounts are made up.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 757.8898 cm
+Q
+q
+1 0 0 1 36 745.8898 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F1 10 Tf 0 0 0 rg (Account holder: TEST USER  ) Tj (  Account No: XXXXXXXX0000  ) Tj (  Currency: INR) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 733.8898 cm
+q
+BT 1 0 0 1 0 2 Tm 12 TL /F1 10 Tf 0 0 0 rg (Statement period: 01/10/2026 to 30/11/2026  ) Tj (  Opening balance: 45,000.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 723.8898 cm
+Q
+q
+1 0 0 1 32.6378 39.88976 cm
+q
+.827451 .827451 .827451 rg
+n 0 684 530 -18 re f*
+0 0 0 rg
+BT /F1 7.5 Tf 12 TL ET
+BT 1 0 0 1 6 673.5 Tm (Date) Tj T* ET
+BT 1 0 0 1 56 673.5 Tm (Narration) Tj T* ET
+BT 1 0 0 1 314.4075 673.5 Tm (Withdrawal Amt.) Tj T* ET
+BT 1 0 0 1 396.07 673.5 Tm (Deposit Amt.) Tj T* ET
+BT 1 0 0 1 469.8125 673.5 Tm (Closing Balance) Tj T* ET
+BT 1 0 0 1 6 655.5 Tm (01/10/26) Tj T* ET
+BT 1 0 0 1 56 655.5 Tm (SALARY CREDIT ACME TECH PVT LTD) Tj T* ET
+BT 1 0 0 1 369 655.5 Tm  T* ET
+BT 1 0 0 1 399.385 655.5 Tm (1,20,000.00) Tj T* ET
+BT 1 0 0 1 484.385 655.5 Tm (1,65,000.00) Tj T* ET
+BT 1 0 0 1 6 637.5 Tm (02/10/26) Tj T* ET
+BT 1 0 0 1 56 637.5 Tm (UPI-LANDLORD RENT-XXXX4521@okaxis-RENT OCT) Tj T* ET
+BT 1 0 0 1 335.64 637.5 Tm (28,000.00) Tj T* ET
+BT 1 0 0 1 439 637.5 Tm  T* ET
+BT 1 0 0 1 484.385 637.5 Tm (1,37,000.00) Tj T* ET
+BT 1 0 0 1 6 619.5 Tm (03/10/26) Tj T* ET
+BT 1 0 0 1 56 619.5 Tm (UPI-SWIGGY-swiggy@icici-ORDER) Tj T* ET
+BT 1 0 0 1 346.065 619.5 Tm (412.00) Tj T* ET
+BT 1 0 0 1 439 619.5 Tm  T* ET
+BT 1 0 0 1 484.385 619.5 Tm (1,36,588.00) Tj T* ET
+BT 1 0 0 1 6 601.5 Tm (05/10/26) Tj T* ET
+BT 1 0 0 1 56 601.5 Tm (NETFLIX.COM SUBSCRIPTION) Tj T* ET
+BT 1 0 0 1 346.065 601.5 Tm (649.00) Tj T* ET
+BT 1 0 0 1 439 601.5 Tm  T* ET
+BT 1 0 0 1 484.385 601.5 Tm (1,35,939.00) Tj T* ET
+BT 1 0 0 1 6 583.5 Tm (05/10/26) Tj T* ET
+BT 1 0 0 1 56 583.5 Tm (SPOTIFY INDIA) Tj T* ET
+BT 1 0 0 1 346.065 583.5 Tm (119.00) Tj T* ET
+BT 1 0 0 1 439 583.5 Tm  T* ET
+BT 1 0 0 1 484.385 583.5 Tm (1,35,820.00) Tj T* ET
+BT 1 0 0 1 6 565.5 Tm (07/10/26) Tj T* ET
+BT 1 0 0 1 56 565.5 Tm (POS BIGBASKET MUMBAI) Tj T* ET
+BT 1 0 0 1 339.81 565.5 Tm (3,240.00) Tj T* ET
+BT 1 0 0 1 439 565.5 Tm  T* ET
+BT 1 0 0 1 484.385 565.5 Tm (1,32,580.00) Tj T* ET
+BT 1 0 0 1 6 547.5 Tm (09/10/26) Tj T* ET
+BT 1 0 0 1 56 547.5 Tm (UPI-ZOMATO-zomato@ybl) Tj T* ET
+BT 1 0 0 1 346.065 547.5 Tm (655.00) Tj T* ET
+BT 1 0 0 1 439 547.5 Tm  T* ET
+BT 1 0 0 1 484.385 547.5 Tm (1,31,925.00) Tj T* ET
+BT 1 0 0 1 6 529.5 Tm (10/10/26) Tj T* ET
+BT 1 0 0 1 56 529.5 Tm (TATA POWER ELECTRICITY BILL) Tj T* ET
+BT 1 0 0 1 339.81 529.5 Tm (1,830.00) Tj T* ET
+BT 1 0 0 1 439 529.5 Tm  T* ET
+BT 1 0 0 1 484.385 529.5 Tm (1,30,095.00) Tj T* ET
+BT 1 0 0 1 6 511.5 Tm (11/10/26) Tj T* ET
+BT 1 0 0 1 56 511.5 Tm (UBER INDIA TRIP) Tj T* ET
+BT 1 0 0 1 346.065 511.5 Tm (286.00) Tj T* ET
+BT 1 0 0 1 439 511.5 Tm  T* ET
+BT 1 0 0 1 484.385 511.5 Tm (1,29,809.00) Tj T* ET
+BT 1 0 0 1 6 493.5 Tm (12/10/26) Tj T* ET
+BT 1 0 0 1 56 493.5 Tm (AMAZON PAY INDIA PURCHASE) Tj T* ET
+BT 1 0 0 1 339.81 493.5 Tm (4,599.00) Tj T* ET
+BT 1 0 0 1 439 493.5 Tm  T* ET
+BT 1 0 0 1 484.385 493.5 Tm (1,25,210.00) Tj T* ET
+BT 1 0 0 1 6 475.5 Tm (14/10/26) Tj T* ET
+BT 1 0 0 1 56 475.5 Tm (UPI-SWIGGY-swiggy@icici-ORDER) Tj T* ET
+BT 1 0 0 1 346.065 475.5 Tm (538.00) Tj T* ET
+BT 1 0 0 1 439 475.5 Tm  T* ET
+BT 1 0 0 1 484.385 475.5 Tm (1,24,672.00) Tj T* ET
+BT 1 0 0 1 6 457.5 Tm (15/10/26) Tj T* ET
+BT 1 0 0 1 56 457.5 Tm (SIP ZERODHA MUTUAL FUND) Tj T* ET
+BT 1 0 0 1 335.64 457.5 Tm (10,000.00) Tj T* ET
+BT 1 0 0 1 439 457.5 Tm  T* ET
+BT 1 0 0 1 484.385 457.5 Tm (1,14,672.00) Tj T* ET
+BT 1 0 0 1 6 439.5 Tm (16/10/26) Tj T* ET
+BT 1 0 0 1 56 439.5 Tm (ATM CASH WITHDRAWAL) Tj T* ET
+BT 1 0 0 1 339.81 439.5 Tm (3,000.00) Tj T* ET
+BT 1 0 0 1 439 439.5 Tm  T* ET
+BT 1 0 0 1 484.385 439.5 Tm (1,11,672.00) Tj T* ET
+BT 1 0 0 1 6 421.5 Tm (18/10/26) Tj T* ET
+BT 1 0 0 1 56 421.5 Tm (AIRTEL POSTPAID BILL) Tj T* ET
+BT 1 0 0 1 346.065 421.5 Tm (599.00) Tj T* ET
+BT 1 0 0 1 439 421.5 Tm  T* ET
+BT 1 0 0 1 484.385 421.5 Tm (1,11,073.00) Tj T* ET
+BT 1 0 0 1 6 403.5 Tm (20/10/26) Tj T* ET
+BT 1 0 0 1 56 403.5 Tm (UPI-ZOMATO-zomato@ybl) Tj T* ET
+BT 1 0 0 1 346.065 403.5 Tm (720.00) Tj T* ET
+BT 1 0 0 1 439 403.5 Tm  T* ET
+BT 1 0 0 1 484.385 403.5 Tm (1,10,353.00) Tj T* ET
+BT 1 0 0 1 6 385.5 Tm (22/10/26) Tj T* ET
+BT 1 0 0 1 56 385.5 Tm (CREDIT CARD PAYMENT EXAMPLE CARD) Tj T* ET
+BT 1 0 0 1 335.64 385.5 Tm (18,450.00) Tj T* ET
+BT 1 0 0 1 439 385.5 Tm  T* ET
+BT 1 0 0 1 490.64 385.5 Tm (91,903.00) Tj T* ET
+BT 1 0 0 1 6 367.5 Tm (25/10/26) Tj T* ET
+BT 1 0 0 1 56 367.5 Tm (SMS ALERT CHARGES) Tj T* ET
+BT 1 0 0 1 350.235 367.5 Tm (15.00) Tj T* ET
+BT 1 0 0 1 439 367.5 Tm  T* ET
+BT 1 0 0 1 490.64 367.5 Tm (91,888.00) Tj T* ET
+BT 1 0 0 1 6 349.5 Tm (25/10/26) Tj T* ET
+BT 1 0 0 1 56 349.5 Tm (GST ON SMS CHARGES) Tj T* ET
+BT 1 0 0 1 354.405 349.5 Tm (2.70) Tj T* ET
+BT 1 0 0 1 439 349.5 Tm  T* ET
+BT 1 0 0 1 490.64 349.5 Tm (91,885.30) Tj T* ET
+BT 1 0 0 1 6 331.5 Tm (28/10/26) Tj T* ET
+BT 1 0 0 1 56 331.5 Tm (CULT.FIT GYM MEMBERSHIP) Tj T* ET
+BT 1 0 0 1 339.81 331.5 Tm (1,499.00) Tj T* ET
+BT 1 0 0 1 439 331.5 Tm  T* ET
+BT 1 0 0 1 490.64 331.5 Tm (90,386.30) Tj T* ET
+BT 1 0 0 1 6 313.5 Tm (01/11/26) Tj T* ET
+BT 1 0 0 1 56 313.5 Tm (SALARY CREDIT ACME TECH PVT LTD) Tj T* ET
+BT 1 0 0 1 369 313.5 Tm  T* ET
+BT 1 0 0 1 399.385 313.5 Tm (1,20,000.00) Tj T* ET
+BT 1 0 0 1 484.385 313.5 Tm (2,10,386.30) Tj T* ET
+BT 1 0 0 1 6 295.5 Tm (02/11/26) Tj T* ET
+BT 1 0 0 1 56 295.5 Tm (UPI-LANDLORD RENT-XXXX4521@okaxis-RENT NOV) Tj T* ET
+BT 1 0 0 1 335.64 295.5 Tm (28,000.00) Tj T* ET
+BT 1 0 0 1 439 295.5 Tm  T* ET
+BT 1 0 0 1 484.385 295.5 Tm (1,82,386.30) Tj T* ET
+BT 1 0 0 1 6 277.5 Tm (04/11/26) Tj T* ET
+BT 1 0 0 1 56 277.5 Tm (UPI-SWIGGY-swiggy@icici-ORDER) Tj T* ET
+BT 1 0 0 1 346.065 277.5 Tm (389.00) Tj T* ET
+BT 1 0 0 1 439 277.5 Tm  T* ET
+BT 1 0 0 1 484.385 277.5 Tm (1,81,997.30) Tj T* ET
+BT 1 0 0 1 6 259.5 Tm (05/11/26) Tj T* ET
+BT 1 0 0 1 56 259.5 Tm (NETFLIX.COM SUBSCRIPTION) Tj T* ET
+BT 1 0 0 1 346.065 259.5 Tm (649.00) Tj T* ET
+BT 1 0 0 1 439 259.5 Tm  T* ET
+BT 1 0 0 1 484.385 259.5 Tm (1,81,348.30) Tj T* ET
+BT 1 0 0 1 6 241.5 Tm (05/11/26) Tj T* ET
+BT 1 0 0 1 56 241.5 Tm (SPOTIFY INDIA) Tj T* ET
+BT 1 0 0 1 346.065 241.5 Tm (119.00) Tj T* ET
+BT 1 0 0 1 439 241.5 Tm  T* ET
+BT 1 0 0 1 484.385 241.5 Tm (1,81,229.30) Tj T* ET
+BT 1 0 0 1 6 223.5 Tm (06/11/26) Tj T* ET
+BT 1 0 0 1 56 223.5 Tm (UPI-BLINKIT-blinkit@ybl) Tj T* ET
+BT 1 0 0 1 339.81 223.5 Tm (1,876.00) Tj T* ET
+BT 1 0 0 1 439 223.5 Tm  T* ET
+BT 1 0 0 1 484.385 223.5 Tm (1,79,353.30) Tj T* ET
+BT 1 0 0 1 6 205.5 Tm (08/11/26) Tj T* ET
+BT 1 0 0 1 56 205.5 Tm (UPI-SWIGGY-swiggy@icici-ORDER) Tj T* ET
+BT 1 0 0 1 346.065 205.5 Tm (612.00) Tj T* ET
+BT 1 0 0 1 439 205.5 Tm  T* ET
+BT 1 0 0 1 484.385 205.5 Tm (1,78,741.30) Tj T* ET
+BT 1 0 0 1 6 187.5 Tm (09/11/26) Tj T* ET
+BT 1 0 0 1 56 187.5 Tm (UBER INDIA TRIP) Tj T* ET
+BT 1 0 0 1 346.065 187.5 Tm (342.00) Tj T* ET
+BT 1 0 0 1 439 187.5 Tm  T* ET
+BT 1 0 0 1 484.385 187.5 Tm (1,78,399.30) Tj T* ET
+BT 1 0 0 1 6 169.5 Tm (10/11/26) Tj T* ET
+BT 1 0 0 1 56 169.5 Tm (TATA POWER ELECTRICITY BILL) Tj T* ET
+BT 1 0 0 1 339.81 169.5 Tm (1,710.00) Tj T* ET
+BT 1 0 0 1 439 169.5 Tm  T* ET
+BT 1 0 0 1 484.385 169.5 Tm (1,76,689.30) Tj T* ET
+BT 1 0 0 1 6 151.5 Tm (12/11/26) Tj T* ET
+BT 1 0 0 1 56 151.5 Tm (FLIPKART INTERNET PURCHASE) Tj T* ET
+BT 1 0 0 1 339.81 151.5 Tm (2,299.00) Tj T* ET
+BT 1 0 0 1 439 151.5 Tm  T* ET
+BT 1 0 0 1 484.385 151.5 Tm (1,74,390.30) Tj T* ET
+BT 1 0 0 1 6 133.5 Tm (15/11/26) Tj T* ET
+BT 1 0 0 1 56 133.5 Tm (SIP ZERODHA MUTUAL FUND) Tj T* ET
+BT 1 0 0 1 335.64 133.5 Tm (10,000.00) Tj T* ET
+BT 1 0 0 1 439 133.5 Tm  T* ET
+BT 1 0 0 1 484.385 133.5 Tm (1,64,390.30) Tj T* ET
+BT 1 0 0 1 6 115.5 Tm (17/11/26) Tj T* ET
+BT 1 0 0 1 56 115.5 Tm (UPI-ZOMATO-zomato@ybl) Tj T* ET
+BT 1 0 0 1 346.065 115.5 Tm (845.00) Tj T* ET
+BT 1 0 0 1 439 115.5 Tm  T* ET
+BT 1 0 0 1 484.385 115.5 Tm (1,63,545.30) Tj T* ET
+BT 1 0 0 1 6 97.5 Tm (18/11/26) Tj T* ET
+BT 1 0 0 1 56 97.5 Tm (AIRTEL POSTPAID BILL) Tj T* ET
+BT 1 0 0 1 346.065 97.5 Tm (599.00) Tj T* ET
+BT 1 0 0 1 439 97.5 Tm  T* ET
+BT 1 0 0 1 484.385 97.5 Tm (1,62,946.30) Tj T* ET
+BT 1 0 0 1 6 79.5 Tm (20/11/26) Tj T* ET
+BT 1 0 0 1 56 79.5 Tm (BOOKMYSHOW TICKETS) Tj T* ET
+BT 1 0 0 1 346.065 79.5 Tm (780.00) Tj T* ET
+BT 1 0 0 1 439 79.5 Tm  T* ET
+BT 1 0 0 1 484.385 79.5 Tm (1,62,166.30) Tj T* ET
+BT 1 0 0 1 6 61.5 Tm (22/11/26) Tj T* ET
+BT 1 0 0 1 56 61.5 Tm (CREDIT CARD PAYMENT EXAMPLE CARD) Tj T* ET
+BT 1 0 0 1 335.64 61.5 Tm (21,300.00) Tj T* ET
+BT 1 0 0 1 439 61.5 Tm  T* ET
+BT 1 0 0 1 484.385 61.5 Tm (1,40,866.30) Tj T* ET
+BT 1 0 0 1 6 43.5 Tm (25/11/26) Tj T* ET
+BT 1 0 0 1 56 43.5 Tm (AMAZON REFUND REVERSAL) Tj T* ET
+BT 1 0 0 1 369 43.5 Tm  T* ET
+BT 1 0 0 1 416.065 43.5 Tm (899.00) Tj T* ET
+BT 1 0 0 1 484.385 43.5 Tm (1,41,765.30) Tj T* ET
+BT 1 0 0 1 6 25.5 Tm (28/11/26) Tj T* ET
+BT 1 0 0 1 56 25.5 Tm (CULT.FIT GYM MEMBERSHIP) Tj T* ET
+BT 1 0 0 1 339.81 25.5 Tm (1,499.00) Tj T* ET
+BT 1 0 0 1 439 25.5 Tm  T* ET
+BT 1 0 0 1 484.385 25.5 Tm (1,40,266.30) Tj T* ET
+BT 1 0 0 1 6 7.5 Tm (29/11/26) Tj T* ET
+BT 1 0 0 1 56 7.5 Tm (MIN BAL CHARGES) Tj T* ET
+BT 1 0 0 1 346.065 7.5 Tm (250.00) Tj T* ET
+BT 1 0 0 1 439 7.5 Tm  T* ET
+BT 1 0 0 1 484.385 7.5 Tm (1,40,016.30) Tj T* ET
+q
+1 J
+1 j
+.501961 .501961 .501961 RG
+.25 w
+n 0 684 m 530 684 l S
+n 0 0 m 530 0 l S
+n 0 0 m 0 684 l S
+n 530 0 m 530 684 l S
+n 0 666 m 530 666 l S
+n 0 648 m 530 648 l S
+n 0 630 m 530 630 l S
+n 0 612 m 530 612 l S
+n 0 594 m 530 594 l S
+n 0 576 m 530 576 l S
+n 0 558 m 530 558 l S
+n 0 540 m 530 540 l S
+n 0 522 m 530 522 l S
+n 0 504 m 530 504 l S
+n 0 486 m 530 486 l S
+n 0 468 m 530 468 l S
+n 0 450 m 530 450 l S
+n 0 432 m 530 432 l S
+n 0 414 m 530 414 l S
+n 0 396 m 530 396 l S
+n 0 378 m 530 378 l S
+n 0 360 m 530 360 l S
+n 0 342 m 530 342 l S
+n 0 324 m 530 324 l S
+n 0 306 m 530 306 l S
+n 0 288 m 530 288 l S
+n 0 270 m 530 270 l S
+n 0 252 m 530 252 l S
+n 0 234 m 530 234 l S
+n 0 216 m 530 216 l S
+n 0 198 m 530 198 l S
+n 0 180 m 530 180 l S
+n 0 162 m 530 162 l S
+n 0 144 m 530 144 l S
+n 0 126 m 530 126 l S
+n 0 108 m 530 108 l S
+n 0 90 m 530 90 l S
+n 0 72 m 530 72 l S
+n 0 54 m 530 54 l S
+n 0 36 m 530 36 l S
+n 0 18 m 530 18 l S
+n 50 0 m 50 684 l S
+n 300 0 m 300 684 l S
+n 375 0 m 375 684 l S
+n 445 0 m 445 684 l S
+Q
+Q
+Q
+ 
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Length 183
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 36 795.8898 cm
+Q
+q
+1 0 0 1 36 783.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Closing balance: 1,40,016.30) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000015 00000 n 
+0000000144 00000 n 
+0000000210 00000 n 
+0000000259 00000 n 
+0000000458 00000 n 
+0000011079 00000 n 
+0000011130 00000 n 
+0000011237 00000 n 
+0000011349 00000 n 
+0000011464 00000 n 
+0000011665 00000 n 
+trailer
+<<
+/Size 12
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+11900
+%%EOF
